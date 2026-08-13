@@ -4,7 +4,7 @@
   - [Breadboard USB Power Supply](#breadboard-usb-power-supply)
     - [MT3608 Boost](#mt3608-boost)
     - [TLV62569 Buck](#tlv62569-buck)
-  - [Ideal Diode - LM74700](#ideal-diode---lm74700)
+  - [2-Channel Ideal Diode - LM74700](#2-channel-ideal-diode---lm74700)
 
 ## Breadboard USB Power Supply
 
@@ -26,11 +26,12 @@ A compact, breadboard-friendly USB power supply based on the TI TLV62569 switchi
 
 ![Breadboard Power Supply - TLV62569](./Breadboard%20Power%20Supply/TLV62569%20Buck/3D.png)
 
-## [Ideal Diode - LM74700](./Ideal%20Diode%20-%20LM74700/README.md)
+## [2-Channel Ideal Diode - LM74700](./Ideal%20Diodes/2-Channel%20Ideal%20Diode%20-%20LM74700/README.md)
 
-A 2-channel Ideal Diode project.
+A dual-channel automatic power ORing board using LM74700 ideal diode controllers, seamlessly switching between two DC inputs (e.g. battery + USB-PD) without manual intervention or diode voltage drop, rated 15A at 24V or 33V with passive cooling only (no heatsink required).
 
 - **Voltage**: 24V / 33V
-- **Current**: 15A
+- **Current**: 15A continuous, no heatsink
+- **Connectors**: XT60 / XT30 / bare-wire — dual footprint, pick one at assembly
 
 ![Ideal Diode - LM74700](./Ideal%20Diode%20-%20LM74700/3D.png)
