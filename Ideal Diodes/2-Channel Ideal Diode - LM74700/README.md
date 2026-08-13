@@ -70,6 +70,20 @@ A dual-channel automatic power ORing board using LM74700 ideal diode controllers
 - Electrolytic capacitor pads use spoke/thermal-relief connections (easier soldering, thermal isolation from the MOSFET)
 - High-current connector pads (XT60/XT30/VOUT) use direct connection — no thermal relief
 
+## Increasing Current Capacity
+
+The board is rated 15A with no heatsink. Based on measured Rds(on) (~3.6mΩ at 25°C, matching the NCEP6080AG typical spec) and the datasheet's Rdson-vs-Tj curve (~0.6%/°C), 15A yields a junction temperature of roughly 91°C at 40°C ambient — about 59°C of margin below the 150°C limit. This assumes θJA ≈ 45°C/W for the DFN5×6 pad on PCB copper, which has not been directly measured; it is an estimate based on published application notes for this package family.
+
+Three options exist to push beyond 15A, without changing the schematic:
+
+1. **Copper-clad heatsink patch (easiest, no new parts).** Bond a small copper or aluminum patch to the top-layer CATHODE copper near Q1/Q2 with thermal adhesive, extending the existing copper pour rather than contacting the MOSFET package directly (DFN5×6 has no top-side thermal path on the standard part — see note below). Estimated θJA improvement to ~33°C/W, raising 15A junction temp to ~75°C, or supporting ~18-19A at the same 91°C target.
+2. **Through-hole heatsink soldered to a copper extension.** A low-cost L-shaped or pin-type heatsink can be through-hole soldered to a copper area adjacent to the MOSFET pad (see Infineon AN "Low-cost heatsinking of SMD power MOSFETs on a single-layer PCB"). No schematic or footprint changes required.
+3. **Dual-side-cooled MOSFET variant.** Some manufacturers offer DFN5×6 parts with an exposed top-side thermal pad on the same 5×6mm footprint (e.g. Infineon SuperSO8 DSC series, AOS AONA66916). These are drop-in footprint replacements for Q1/Q2 that allow a heatsink to bond directly to the top of the package, adding a second thermal path (~30% of die heat) independent of the PCB copper. Confirm an equivalent part exists in the required voltage/Rds(on) range before committing — not all MOSFET families offer a DSC variant.
+
+> **Note:** Standard (non-DSC) DFN5×6 packages have no usable top-side thermal path — the top is molded plastic. Thermal grease/pads applied to the package top (as with a CPU) are not effective on the standard part; heat must be extracted through the exposed bottom pad into PCB copper.
+
+**Before increasing current, check these are not the limiting factor first:** XT30 connector is rated 15A continuous (already the bottleneck if used); the 7.5mm copper trace at its narrowest point handles ~17A at 1oz thickness; XT60 connector is rated 60A and is not a constraint. Any current increase beyond ~17A requires widening the copper path in addition to improving MOSFET cooling, or the copper/connector becomes the new limiting factor before the MOSFET does.
+
 ## Testing
 
 Recommended validation sequence, no load applied for steps 1–3:
