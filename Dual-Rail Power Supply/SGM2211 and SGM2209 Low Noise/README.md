@@ -19,7 +19,7 @@ A ±1.2V–19V adjustable dual-rail linear power supply built around the SGM2211
 
 ## Schematic
 
-![schematic](./Schematic.png)
+![schematic](./Sch.png)
 
 ## PCB
 
