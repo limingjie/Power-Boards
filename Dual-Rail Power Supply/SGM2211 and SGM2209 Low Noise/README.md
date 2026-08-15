@@ -1,4 +1,4 @@
-# Dual-Rail Adjustable Low-Noise Power Supply — SGM2211 + SGM2209
+# Dual-Rail Adjustable Low-Noise Power Supply - SGM2211 + SGM2209
 
 A ±1.2V–19V adjustable dual-rail linear power supply built around the SGM2211 (positive ADJ LDO) and SGM2209 (negative ADJ LDO), with a π-type LC input filter for switching-supply front ends. Output noise sits at the LDO's own noise floor (~14–16µVRMS), verified against three different DC-DC front ends on the bench.
 

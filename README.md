@@ -1,13 +1,13 @@
 # Power Boards
 
 - [Power Boards](#power-boards)
-  - [2-Channel Ideal Diode - LM74700](#2-channel-ideal-diode---lm74700)
-  - [Dual-Rail Adjustable Low-Noise Power Supply — SGM2211 + SGM2209](#dual-rail-adjustable-low-noise-power-supply--sgm2211--sgm2209)
+  - [Dual-Channel Ideal Diode Power ORing - LM74700](#dual-channel-ideal-diode-power-oring---lm74700)
+  - [Dual-Rail Adjustable Low-Noise Power Supply - SGM2211 + SGM2209](#dual-rail-adjustable-low-noise-power-supply---sgm2211--sgm2209)
   - [Breadboard USB Power Supply](#breadboard-usb-power-supply)
     - [MT3608 Boost](#mt3608-boost)
     - [TLV62569 Buck](#tlv62569-buck)
 
-## [2-Channel Ideal Diode - LM74700](./Ideal%20Diodes/2-Channel%20Ideal%20Diode%20-%20LM74700/README.md)
+## [Dual-Channel Ideal Diode Power ORing - LM74700](./Ideal%20Diodes/2-Channel%20Ideal%20Diode%20-%20LM74700/README.md)
 
 A dual-channel automatic power ORing board using LM74700 ideal diode controllers, seamlessly switching between two DC inputs (e.g. battery + USB-PD) without manual intervention or diode voltage drop, rated 15A at 24V or 33V with passive cooling only (no heatsink required).
 
@@ -17,7 +17,7 @@ A dual-channel automatic power ORing board using LM74700 ideal diode controllers
 
 ![Ideal Diode - LM74700](./Ideal%20Diodes/2-Channel%20Ideal%20Diode%20-%20LM74700/3D.png)
 
-## [Dual-Rail Adjustable Low-Noise Power Supply — SGM2211 + SGM2209](./Dual-Rail%20Power%20Supply/SGM2211%20and%20SGM2209%20Low%20Noise/README.md)
+## [Dual-Rail Adjustable Low-Noise Power Supply - SGM2211 + SGM2209](./Dual-Rail%20Power%20Supply/SGM2211%20and%20SGM2209%20Low%20Noise/README.md)
 
 A ±1.2V–19V adjustable dual-rail linear power supply built around the SGM2211 (positive ADJ LDO) and SGM2209 (negative ADJ LDO), with a π-type LC input filter for switching-supply front ends. Output noise sits at the LDO's own noise floor (~14–16µVRMS), verified against three different DC-DC front ends on the bench.
 

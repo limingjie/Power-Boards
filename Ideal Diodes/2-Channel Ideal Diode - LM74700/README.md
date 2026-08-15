@@ -1,4 +1,4 @@
-# 2-Channel Ideal Diode - LM74700
+# Dual-Channel Ideal Diode Power ORing - LM74700
 
 A dual-channel automatic power ORing board using LM74700 ideal diode controllers, seamlessly switching between two DC inputs (e.g. battery + USB-PD) without manual intervention or diode voltage drop, rated 15A at 24V or 33V with passive cooling only (no heatsink required).
 
