@@ -1,13 +1,16 @@
-# Breadboard USB Power Supply - TLV62569 Buck
+# Breadboard USB Power Supply — TLV62569 Buck
 
-A compact, breadboard-friendly USB power supply based on the TI TLV62569 switching regulator.
+Compact, breadboard-friendly buck converter based on the TI TLV62569 synchronous step-down regulator. Designed for easy integration on a breadboard or small prototyping board with USB Type-C 5 V input and an adjustable output from 0.6 V to 5 V.
 
-- **Input**:  USB Type-C 5V
-- **Output**: 0.6-5V / 2A Max
+- **Input**: USB Type-C 5 V
+- **Output**: adjustable 0.6–5.0 V
+- **Output Current**: up to 2 A
+- **Output Noise**: ~21 mV p-p at 3.3 V output, 1 A load
+- Small footprint, breadboard-compatible pinout
 
 ## Schematic
 
-![schematic](./Schematic.png)
+![Schematic](./Sch.png)
 
 ## PCB
 
@@ -15,8 +18,14 @@ A compact, breadboard-friendly USB power supply based on the TI TLV62569 switchi
 
 ### Top
 
-![PCB - Top](./PCB_Top.png)
+![PCB Top](./PCB_Top.png)
 
 ### Bottom
 
-![PCB - Bottom](./PCB_Bottom.png)
+![PCB Bottom](./PCB_Bottom.png)
+
+## Output Noise
+
+~21 mV p-p at 3.3 V output, 1 A load.
+
+![Noise](./Noise_1A.png)
